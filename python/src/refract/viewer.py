@@ -82,7 +82,7 @@ class Viewer:
         self.ax_map.set_xlabel('Longitude [deg]', color=FG, fontsize=8)
         self.ax_map.set_ylabel('Latitude [deg]', color=FG, fontsize=8)
         lat0 = np.nanmean(track['latitude']) if np.any(np.isfinite(track['latitude'])) else 0.0
-        self.ax_map.set_aspect(1.0 / np.cos(np.radians(lat0)), adjustable='datalim')
+        self.ax_map.set_aspect(1.0 / np.cos(np.radians(lat0)), adjustable='box')
         self.ax_map.ticklabel_format(useOffset=False)
         if np.any(np.isfinite(track['latitude'])):
             pad = 0.01
@@ -194,7 +194,7 @@ class Viewer:
         # Info
         names = [n for n in ais['ship_name'] if n]
         self.info.set_text('\n'.join([
-            f"Frame {self.idx + 1}/{len(self.run)}   {frame['file']} / {frame['group']}",
+            f"Frame {self.idx} of 0-{len(self.run) - 1}   {frame['file']} / {frame['group']}",
             f"Time  {rd['timestamp_str']} UTC   Range {rc['range_meters']} m   "
             f"Grid {'raw (linear)' if self.use_raw else 'display-mapped'}",
             f"Lat {_na(lat, '.6f')}  Lon {_na(lon, '.6f')}  SOG {_na(pl['speed_knots'], '.1f')} kn  "

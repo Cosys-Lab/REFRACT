@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or the REFRACT data set, please cite it as below."
+title: "REFRACT: readers and viewers for a marine radar data set"
+type: software
+version: 1.0.0
+date-released: 2026-12-09
+license: MIT
+repository-code: "https://github.com/Cosys-Lab/REFRACT"
+authors:
+  - family-names: Steckel
+    given-names: Jan
+    affiliation: "Cosys-Lab, University of Antwerp"
+keywords:
+  - marine radar
+  - X-band radar
+  - AIS
+  - HDF5
+  - vessel detection
+  - dataset tools

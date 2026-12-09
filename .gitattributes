@@ -2,3 +2,4 @@
 *.h5 binary
 *.m text eol=lf
 *.py text eol=lf
+*.sh text eol=lf

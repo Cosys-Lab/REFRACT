@@ -1,0 +1,14 @@
+{
+  "title": "REFRACT: readers and viewers for a marine radar data set",
+  "upload_type": "software",
+  "description": "<p>Python and MATLAB tools to open, browse and plot the REFRACT marine radar data set: Navico HALO 20 X-band radar recordings with own-ship GPS, heading and speed and the AIS reports of surrounding ships, stored as HDF5. Both packages provide readers, polar-to-Cartesian (PPI) scan conversion, North-up/head-up display, an interactive viewer that scrubs through a recording, and video export, with identical results. The repository also documents the file format and contains the logger that recorded the data.</p>",
+  "creators": [
+    {
+      "name": "Steckel, Jan",
+      "affiliation": "Cosys-Lab, University of Antwerp"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["marine radar", "X-band radar", "AIS", "HDF5", "vessel detection", "dataset tools"],
+  "version": "1.0.0"
+}

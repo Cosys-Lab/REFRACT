@@ -12,7 +12,7 @@ Conventions (shared with the MATLAB package):
     Interpolation is bilinear in (bearing, range), periodic in bearing.
     Pixels beyond R are 0.
     A rotation is applied as a circular shift of the spokes by
-    ``round(rotation / spoke_spacing)`` rows (spoke spacing 360/2048 deg).
+    ``floor(rotation / spoke_spacing + 0.5)`` rows (spoke spacing 360/2048 deg).
 """
 from functools import lru_cache
 
@@ -53,7 +53,7 @@ def rotate_grid(grid, bearing_deg, rotation):
     if rotation == 0:
         return grid
     spacing = 360.0 / len(bearing_deg)
-    shift = int(np.round(rotation / spacing))
+    shift = int(np.floor(rotation / spacing + 0.5))     # same rounding as MATLAB floor(x + 0.5)
     return np.roll(grid, shift, axis=0)
 
 

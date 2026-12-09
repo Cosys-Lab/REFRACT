@@ -1,0 +1,482 @@
+[
+ {
+  "run": "20260502",
+  "files": 42,
+  "frames": 2066,
+  "start_utc": "2026-05-02 07:32",
+  "stop_utc": "08:40",
+  "hours": 1.1209344444444445,
+  "distance_km": 17.868808694289147,
+  "latitude": [
+   51.59342,
+   51.62226166666667
+  ],
+  "longitude": [
+   3.700378333333333,
+   3.7438966666666667
+  ],
+  "frames_without_fix": 0,
+  "max_speed_knots": 14.8,
+  "range_settings_m": [
+   796,
+   1592,
+   2387,
+   3183,
+   4775
+  ],
+  "ais_max": 31,
+  "ais_mean": 21.20183930300097,
+  "ais_unique_mmsi_sampled": 35,
+  "offset_heading_deg": -5.0,
+  "offset_cog_deg": 0.0,
+  "offset_targets": [
+   652,
+   649
+  ]
+ },
+ {
+  "run": "20260627",
+  "files": 90,
+  "frames": 4488,
+  "start_utc": "2026-06-27 07:31",
+  "stop_utc": "09:53",
+  "hours": 2.3558516666666667,
+  "distance_km": 26.308401321645526,
+  "latitude": [
+   51.51439833333333,
+   51.61034166666666
+  ],
+  "longitude": [
+   3.718575,
+   3.9350383333333334
+  ],
+  "frames_without_fix": 0,
+  "max_speed_knots": 12.6,
+  "range_settings_m": [
+   399,
+   796,
+   1592,
+   2387,
+   3183,
+   4775,
+   6366,
+   9549
+  ],
+  "ais_max": 24,
+  "ais_mean": 12.153520499108735,
+  "ais_unique_mmsi_sampled": 78,
+  "offset_heading_deg": -15.5,
+  "offset_cog_deg": -0.5,
+  "offset_targets": [
+   373,
+   275
+  ]
+ },
+ {
+  "run": "20260703/run_001_goes_to_roompot",
+  "files": 101,
+  "frames": 5006,
+  "start_utc": "2026-07-03 07:43",
+  "stop_utc": "10:24",
+  "hours": 2.682274722222222,
+  "distance_km": 27.259570262771284,
+  "latitude": [
+   51.51461833333333,
+   51.61515333333333
+  ],
+  "longitude": [
+   3.7170283333333334,
+   3.9348633333333334
+  ],
+  "frames_without_fix": 0,
+  "max_speed_knots": 15.7,
+  "range_settings_m": [
+   172,
+   399,
+   1592,
+   2387,
+   3183,
+   4775,
+   6366
+  ],
+  "ais_max": 33,
+  "ais_mean": 12.405713144226928,
+  "ais_unique_mmsi_sampled": 91,
+  "offset_heading_deg": 5.5,
+  "offset_cog_deg": 0.5,
+  "offset_targets": [
+   325,
+   211
+  ]
+ },
+ {
+  "run": "20260704/run_001_rp_to_colijn",
+  "files": 93,
+  "frames": 4626,
+  "start_utc": "2026-07-04 06:20",
+  "stop_utc": "08:55",
+  "hours": 2.5799680555555558,
+  "distance_km": 25.808687422289253,
+  "latitude": [
+   51.53461,
+   51.60847166666667
+  ],
+  "longitude": [
+   3.715936666666667,
+   3.9441533333333334
+  ],
+  "frames_without_fix": 0,
+  "max_speed_knots": 13.3,
+  "range_settings_m": [
+   1592,
+   2387,
+   4775,
+   6366,
+   9549,
+   12732,
+   19099,
+   25465,
+   38197
+  ],
+  "ais_max": 25,
+  "ais_mean": 14.857976653696499,
+  "ais_unique_mmsi_sampled": 80,
+  "offset_heading_deg": -24.5,
+  "offset_cog_deg": 0.0,
+  "offset_targets": [
+   564,
+   219
+  ]
+ },
+ {
+  "run": "20260704/run_002_gs_to_rp",
+  "files": 46,
+  "frames": 2292,
+  "start_utc": "2026-07-04 11:38",
+  "stop_utc": "12:51",
+  "hours": 1.2153802777777778,
+  "distance_km": 20.58456668917014,
+  "latitude": [
+   51.54855333333333,
+   51.614781666666666
+  ],
+  "longitude": [
+   3.7186066666666666,
+   3.920603333333333
+  ],
+  "frames_without_fix": 0,
+  "max_speed_knots": 13.4,
+  "range_settings_m": [
+   1592,
+   2387,
+   4775,
+   6366,
+   9549
+  ],
+  "ais_max": 23,
+  "ais_mean": 14.466404886561955,
+  "ais_unique_mmsi_sampled": 77,
+  "offset_heading_deg": -13.5,
+  "offset_cog_deg": 1.0,
+  "offset_targets": [
+   523,
+   488
+  ]
+ },
+ {
+  "run": "20260708/run_001_offshore_1",
+  "files": 268,
+  "frames": 13375,
+  "start_utc": "2026-07-08 04:16",
+  "stop_utc": "13:01",
+  "hours": 8.740763055555556,
+  "distance_km": 107.1097832621557,
+  "latitude": [
+   51.593395,
+   51.887721666666664
+  ],
+  "longitude": [
+   3.4821999999999997,
+   3.7214583333333335
+  ],
+  "frames_without_fix": 0,
+  "max_speed_knots": 17.6,
+  "range_settings_m": [
+   86,
+   129,
+   399,
+   796,
+   1592,
+   2387,
+   3183,
+   4775,
+   6366,
+   9549,
+   12732,
+   19099,
+   25465,
+   38197
+  ],
+  "ais_max": 21,
+  "ais_mean": 8.560373831775701,
+  "ais_unique_mmsi_sampled": 86,
+  "offset_heading_deg": -17.0,
+  "offset_cog_deg": -1.5,
+  "offset_targets": [
+   273,
+   152
+  ]
+ },
+ {
+  "run": "20260715/run_001_oosterschelde",
+  "files": 165,
+  "frames": 8209,
+  "start_utc": "2026-07-15 08:30",
+  "stop_utc": "12:58",
+  "hours": 4.468634722222222,
+  "distance_km": 60.32922598079938,
+  "latitude": [
+   51.593401666666665,
+   51.68674
+  ],
+  "longitude": [
+   3.70874,
+   3.912495
+  ],
+  "frames_without_fix": 0,
+  "max_speed_knots": 16.2,
+  "range_settings_m": [
+   1592,
+   2387,
+   3183,
+   4775,
+   6366,
+   9549,
+   12732
+  ],
+  "ais_max": 27,
+  "ais_mean": 13.083201364356194,
+  "ais_unique_mmsi_sampled": 117,
+  "offset_heading_deg": -6.5,
+  "offset_cog_deg": 0.0,
+  "offset_targets": [
+   460,
+   351
+  ]
+ },
+ {
+  "run": "20260724/run_001_offshore_2",
+  "files": 139,
+  "frames": 6944,
+  "start_utc": "2026-07-24 04:49",
+  "stop_utc": "09:12",
+  "hours": 4.383470555555555,
+  "distance_km": 63.97846967459451,
+  "latitude": [
+   51.5616,
+   51.671375
+  ],
+  "longitude": [
+   3.25466,
+   3.7211716666666668
+  ],
+  "frames_without_fix": 0,
+  "max_speed_knots": 17.5,
+  "range_settings_m": [
+   1289,
+   1719,
+   3438,
+   4799,
+   6875,
+   9598,
+   13750,
+   20625,
+   27500,
+   41250
+  ],
+  "ais_max": 42,
+  "ais_mean": 14.033698156682028,
+  "ais_unique_mmsi_sampled": 97,
+  "offset_heading_deg": -10.0,
+  "offset_cog_deg": -1.0,
+  "offset_targets": [
+   411,
+   253
+  ]
+ },
+ {
+  "run": "20260724/run_002_short_coastal",
+  "files": 12,
+  "frames": 576,
+  "start_utc": "2026-07-24 16:00",
+  "stop_utc": "16:19",
+  "hours": 0.31730861111111114,
+  "distance_km": 5.092293415602623,
+  "latitude": [
+   51.60933,
+   51.629603333333336
+  ],
+  "longitude": [
+   3.5958233333333336,
+   3.65268
+  ],
+  "frames_without_fix": 0,
+  "max_speed_knots": 14.9,
+  "range_settings_m": [
+   9598
+  ],
+  "ais_max": 29,
+  "ais_mean": 22.022569444444443,
+  "ais_unique_mmsi_sampled": 31,
+  "offset_heading_deg": -13.5,
+  "offset_cog_deg": -7.0,
+  "offset_targets": [
+   783,
+   641
+  ]
+ },
+ {
+  "run": "20260724/run_003_short_coastal_2",
+  "files": 14,
+  "frames": 683,
+  "start_utc": "2026-07-24 16:42",
+  "stop_utc": "17:06",
+  "hours": 0.3843827777777778,
+  "distance_km": 7.219600648523583,
+  "latitude": [
+   51.59588166666666,
+   51.631598333333336
+  ],
+  "longitude": [
+   3.5960016666666665,
+   3.6584583333333334
+  ],
+  "frames_without_fix": 0,
+  "max_speed_knots": 16.0,
+  "range_settings_m": [
+   6875,
+   9598,
+   13750
+  ],
+  "ais_max": 22,
+  "ais_mean": 11.710102489019034,
+  "ais_unique_mmsi_sampled": 24,
+  "offset_heading_deg": -23.5,
+  "offset_cog_deg": -14.0,
+  "offset_targets": [
+   368,
+   287
+  ]
+ },
+ {
+  "run": "20260728/run_001_to_cadzand",
+  "files": 111,
+  "frames": 5536,
+  "start_utc": "2026-07-28 09:33",
+  "stop_utc": "12:45",
+  "hours": 3.1898561111111112,
+  "distance_km": 51.72464699917498,
+  "latitude": [
+   51.421436666666665,
+   51.621065
+  ],
+  "longitude": [
+   3.385395,
+   3.721443333333333
+  ],
+  "frames_without_fix": 0,
+  "max_speed_knots": 16.5,
+  "range_settings_m": [
+   430,
+   1719,
+   3438,
+   6875,
+   9598,
+   13750,
+   20625,
+   27500
+  ],
+  "ais_max": 32,
+  "ais_mean": 16.626083815028903,
+  "ais_unique_mmsi_sampled": 96,
+  "offset_heading_deg": -10.0,
+  "offset_cog_deg": -4.0,
+  "offset_targets": [
+   496,
+   322
+  ]
+ },
+ {
+  "run": "20260728/run_002_to_banjaard",
+  "files": 77,
+  "frames": 3809,
+  "start_utc": "2026-07-28 16:23",
+  "stop_utc": "19:00",
+  "hours": 2.612251111111111,
+  "distance_km": 50.74702554000244,
+  "latitude": [
+   51.421216666666666,
+   51.59986833333333
+  ],
+  "longitude": [
+   3.3638500000000002,
+   3.6422
+  ],
+  "frames_without_fix": 0,
+  "max_speed_knots": 16.4,
+  "range_settings_m": [
+   9598,
+   13750,
+   20625,
+   27500,
+   41250,
+   61875,
+   82500,
+   86750
+  ],
+  "ais_max": 12,
+  "ais_mean": 7.1097400892622735,
+  "ais_unique_mmsi_sampled": 26,
+  "offset_heading_deg": -7.5,
+  "offset_cog_deg": -9.0,
+  "offset_targets": [
+   191,
+   136
+  ]
+ },
+ {
+  "run": "20260729/run_001_long_trip",
+  "files": 190,
+  "frames": 9456,
+  "start_utc": "2026-07-29 08:18",
+  "stop_utc": "14:49",
+  "hours": 6.527713888888889,
+  "distance_km": 94.54705513828546,
+  "latitude": [
+   51.59724,
+   51.92572333333333
+  ],
+  "longitude": [
+   3.5660416666666666,
+   3.6892383333333334
+  ],
+  "frames_without_fix": 0,
+  "max_speed_knots": 17.5,
+  "range_settings_m": [
+   6875,
+   9598,
+   13750,
+   20625,
+   41250
+  ],
+  "ais_max": 21,
+  "ais_mean": 7.230435702199662,
+  "ais_unique_mmsi_sampled": 66,
+  "offset_heading_deg": -7.0,
+  "offset_cog_deg": -3.0,
+  "offset_targets": [
+   237,
+   117
+  ]
+ }
+]
