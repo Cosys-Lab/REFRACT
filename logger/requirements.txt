@@ -1,0 +1,7 @@
+h5py>=3.0
+numpy>=1.20
+pyserial>=3.5
+pynmea2>=1.18
+pyais>=3.0
+matplotlib>=3.5
+scapy>=2.5

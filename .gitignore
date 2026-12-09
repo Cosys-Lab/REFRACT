@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+
+# MATLAB
+*.asv
+*.mex*
+slprj/
+
+# Outputs
+*.mp4
+*.gif
+*.avi
+output/
+
+# Full data set lives outside the repository; only sample_data/ is tracked
+data/
