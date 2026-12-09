@@ -13,11 +13,11 @@ The recordings were made between May and July 2026. They consist of 13 runs (40.
 
 | Run | Date | Duration | Frames | Area |
 |---|---|---|---|---|
-| 20260502 | 2 May | 1.1 h | 2,066 | [area] |
-| 20260627 | 27 June | 2.4 h | 4,488 | [area] |
+| 20260502 | 2 May | 1.1 h | 2,066 | Zeeland |
+| 20260627 | 27 June | 2.4 h | 4,488 | Zeeland |
 | run_001_goes_to_roompot | 3 July | 2.7 h | 5,006 | Roompot |
-| run_001_rp_to_colijn | 4 July | 2.6 h | 4,626 | [area] |
-| run_002_gs_to_rp | 4 July | 1.2 h | 2,292 | [area] |
+| run_001_rp_to_colijn | 4 July | 2.6 h | 4,626 | Zeeland |
+| run_002_gs_to_rp | 4 July | 1.2 h | 2,292 | Zeeland |
 | run_001_offshore_1 | 8 July | 8.7 h | 13,375 | North Sea, offshore |
 | run_001_oosterschelde | 15 July | 4.5 h | 8,209 | Oosterschelde |
 | run_001_offshore_2 | 24 July | 4.4 h | 6,944 | North Sea, offshore |
@@ -25,7 +25,7 @@ The recordings were made between May and July 2026. They consist of 13 runs (40.
 | run_003_short_coastal_2 | 24 July | 0.4 h | 683 | Coastal |
 | run_001_to_cadzand | 28 July | 3.2 h | 5,536 | Towards Cadzand |
 | run_002_to_banjaard | 28 July | 2.6 h | 3,809 | Towards the Banjaard |
-| run_001_long_trip | 29 July | 6.5 h | 9,456 | [area] |
+| run_001_long_trip | 29 July | 6.5 h | 9,456 | Zeeland |
 
 refract_dataset_overview.pdf gives maps and statistics for each run.
 
